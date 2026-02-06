@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #f4f7ff, #ffffff);
+  padding: 40px 16px;
+  color: #111;
+}
+
+h1 {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  letter-spacing: 0.5px;
+}
+
+/* Table container */
+.table-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  border-radius: 16px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead th {
+  background: linear-gradient(90deg, #0066ff, #008cff);
+  color: white;
+  font-size: 20px;
+  padding: 18px;
+  text-align: center;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+thead th:last-child {
+  border-right: none;
+}
+
+tbody tr {
+  transition: all 0.25s ease;
+}
+
+tbody tr:hover {
+  background: rgba(0, 102, 255, 0.06);
+  transform: scale(1.01);
+}
+
+td {
+  padding: 26px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  vertical-align: middle;
+}
+
+td:first-child {
+  width: 50%;
+  text-align: center;
+  border-right: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Image styles */
+.product-img {
+  width: 150px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-img:hover {
+  transform: scale(1.08) rotate(-1deg);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+/* List styles */
+ul {
+  padding-left: 22px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+ul li {
+  margin: 6px 0;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+  h1 {
+    font-size: 26px;
+  }
+
+  td {
+    padding: 18px;
+  }
+
+  ul {
+    font-size: 16px;
+  }
+
+  .product-img {
+    width: 130px;
+    height: 95px;
+  }
+}
+
+@media (max-width: 650px) {
+  table, thead, tbody, th, td, tr {
+    display: block;
+    width: 100%;
+  }
+
+  thead {
+    display: none;
+  }
+
+  tbody tr {
+    margin: 18px 0;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  }
+
+  td:first-child {
+    border-right: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  }
+
+  td {
+    border-top: none;
+  }
+
+  td::before {
+    content: attr(data-label);
+    display: block;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #0066ff;
+  }
+}
